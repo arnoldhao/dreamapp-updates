@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "appId": "cc.dreamapp.dreamcreator",
-  "manifestVersion": "2026.11.28.3691",
+  "manifestVersion": "2026.11.29.3692",
   "defaultChannel": "stable",
-  "updatedAt": "2026-11-28T22:34:46.580Z",
+  "updatedAt": "2026-11-29T03:14:32.178Z",
   "channels": {
     "stable": {
       "app": {
@@ -401,5 +401,5 @@
       }
     }
   },
-  "sourceRevision": "f662a0475be2c4807571acbaded585751566da2a"
+  "sourceRevision": "3eef590eadf59478ecfe4bc3b32de037e38600e0"
 }
