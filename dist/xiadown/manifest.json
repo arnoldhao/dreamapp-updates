@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "appId": "cc.dreamapp.xiadown",
-  "manifestVersion": "2026.12.26.3768",
+  "manifestVersion": "2026.12.26.3769",
   "defaultChannel": "stable",
-  "updatedAt": "2026-12-26T15:14:15.922Z",
+  "updatedAt": "2026-12-26T19:39:33.145Z",
   "channels": {
     "stable": {
       "app": {
@@ -438,5 +438,5 @@
       }
     }
   },
-  "sourceRevision": "deeb71d0a52f6024aa9c1852cf88bc5ce69e84cf"
+  "sourceRevision": "a54c5d862e7bb42f525ce907f6e1efa03a74198d"
 }
