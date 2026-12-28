@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "appId": "cc.dreamapp.dreamcreator",
-  "manifestVersion": "2026.12.28.3776",
+  "manifestVersion": "2026.12.28.3777",
   "defaultChannel": "stable",
-  "updatedAt": "2026-12-28T09:40:44.636Z",
+  "updatedAt": "2026-12-28T20:44:58.057Z",
   "channels": {
     "stable": {
       "app": {
@@ -197,7 +197,7 @@
             "owner": "jellyfin",
             "repo": "jellyfin-ffmpeg"
           },
-          "upstreamVersion": "8.1.3-2",
+          "upstreamVersion": "8.1.4-1",
           "recommendedVersion": "7.1.3-5",
           "publishedAt": "2026-04-05T16:03:50Z",
           "autoUpdate": false,
@@ -401,5 +401,5 @@
       }
     }
   },
-  "sourceRevision": "bfbf1efe983ee4fc2ebe77b8746d89ce6717aa09"
+  "sourceRevision": "5a13b2ffdfe216cd227af2ce2e0c4c5f6d8d8b0d"
 }

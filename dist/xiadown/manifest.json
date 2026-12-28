@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "appId": "cc.dreamapp.xiadown",
-  "manifestVersion": "2026.12.28.3776",
+  "manifestVersion": "2026.12.28.3777",
   "defaultChannel": "stable",
-  "updatedAt": "2026-12-28T09:40:50.165Z",
+  "updatedAt": "2026-12-28T20:45:03.304Z",
   "channels": {
     "stable": {
       "app": {
@@ -223,35 +223,35 @@
             "owner": "jellyfin",
             "repo": "jellyfin-ffmpeg"
           },
-          "upstreamVersion": "8.1.3-2",
-          "recommendedVersion": "8.1.3-2",
-          "publishedAt": "2026-11-03T17:49:24Z",
+          "upstreamVersion": "8.1.4-1",
+          "recommendedVersion": "8.1.4-1",
+          "publishedAt": "2026-12-28T14:38:17Z",
           "autoUpdate": true,
           "required": true,
           "notes": "Follows the latest stable upstream release.",
-          "releasePage": "https://github.com/jellyfin/jellyfin-ffmpeg/releases/tag/v8.1.3-2",
+          "releasePage": "https://github.com/jellyfin/jellyfin-ffmpeg/releases/tag/v8.1.4-1",
           "compatibility": {
             "minAppVersion": "1.0.0",
             "maxAppVersion": null
           },
           "platforms": {
             "darwin-arm64": {
-              "artifactName": "jellyfin-ffmpeg_8.1.3-2_portable_macarm64-gpl.tar.xz",
+              "artifactName": "jellyfin-ffmpeg_8.1.4-1_portable_macarm64-gpl.tar.xz",
               "contentType": "application/x-xz",
-              "size": 32904768,
-              "sha256": "d898cc819e7c4e9219d6410ddbdaada0838f14bec6ff89e283639915394cb43f",
+              "size": 33180796,
+              "sha256": "351dd6c83ddf1645faf00e837160ee8f63f64b34722baf593aa10c84c6471d7f",
               "sources": [
                 {
                   "name": "gh-proxy",
                   "kind": "proxy",
-                  "url": "https://gh-proxy.com/https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg_8.1.3-2_portable_macarm64-gpl.tar.xz",
+                  "url": "https://gh-proxy.com/https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.4-1/jellyfin-ffmpeg_8.1.4-1_portable_macarm64-gpl.tar.xz",
                   "priority": 10,
                   "enabled": true
                 },
                 {
                   "name": "github",
                   "kind": "origin",
-                  "url": "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg_8.1.3-2_portable_macarm64-gpl.tar.xz",
+                  "url": "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.4-1/jellyfin-ffmpeg_8.1.4-1_portable_macarm64-gpl.tar.xz",
                   "priority": 20,
                   "enabled": true
                 }
@@ -264,22 +264,22 @@
               ]
             },
             "darwin-amd64": {
-              "artifactName": "jellyfin-ffmpeg_8.1.3-2_portable_mac64-gpl.tar.xz",
+              "artifactName": "jellyfin-ffmpeg_8.1.4-1_portable_mac64-gpl.tar.xz",
               "contentType": "application/x-xz",
-              "size": 38099916,
-              "sha256": "d394180f1155f84857544a48a99869f5741ccc50c5a1f73d2797429a2b326448",
+              "size": 38470812,
+              "sha256": "e91cdda8946919856b37df984298dedd7ef5ee41ab1f763236179af131e23cb5",
               "sources": [
                 {
                   "name": "gh-proxy",
                   "kind": "proxy",
-                  "url": "https://gh-proxy.com/https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg_8.1.3-2_portable_mac64-gpl.tar.xz",
+                  "url": "https://gh-proxy.com/https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.4-1/jellyfin-ffmpeg_8.1.4-1_portable_mac64-gpl.tar.xz",
                   "priority": 10,
                   "enabled": true
                 },
                 {
                   "name": "github",
                   "kind": "origin",
-                  "url": "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg_8.1.3-2_portable_mac64-gpl.tar.xz",
+                  "url": "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.4-1/jellyfin-ffmpeg_8.1.4-1_portable_mac64-gpl.tar.xz",
                   "priority": 20,
                   "enabled": true
                 }
@@ -292,22 +292,22 @@
               ]
             },
             "windows-amd64": {
-              "artifactName": "jellyfin-ffmpeg_8.1.3-2_portable_win64-clang-gpl.zip",
+              "artifactName": "jellyfin-ffmpeg_8.1.4-1_portable_win64-clang-gpl.zip",
               "contentType": "application/zip",
-              "size": 68466554,
-              "sha256": "b65dd5011a80b5abec08bd559489cf188217238c8e38b5bf553504c974f5694d",
+              "size": 69315198,
+              "sha256": "df860b3624794a7b96ceed0010d5929a5a9074172a0ba1d81ba32ee172ba7439",
               "sources": [
                 {
                   "name": "gh-proxy",
                   "kind": "proxy",
-                  "url": "https://gh-proxy.com/https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg_8.1.3-2_portable_win64-clang-gpl.zip",
+                  "url": "https://gh-proxy.com/https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.4-1/jellyfin-ffmpeg_8.1.4-1_portable_win64-clang-gpl.zip",
                   "priority": 10,
                   "enabled": true
                 },
                 {
                   "name": "github",
                   "kind": "origin",
-                  "url": "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.3-2/jellyfin-ffmpeg_8.1.3-2_portable_win64-clang-gpl.zip",
+                  "url": "https://github.com/jellyfin/jellyfin-ffmpeg/releases/download/v8.1.4-1/jellyfin-ffmpeg_8.1.4-1_portable_win64-clang-gpl.zip",
                   "priority": 20,
                   "enabled": true
                 }
@@ -438,5 +438,5 @@
       }
     }
   },
-  "sourceRevision": "bfbf1efe983ee4fc2ebe77b8746d89ce6717aa09"
+  "sourceRevision": "5a13b2ffdfe216cd227af2ce2e0c4c5f6d8d8b0d"
 }
